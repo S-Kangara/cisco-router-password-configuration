@@ -6,7 +6,7 @@ This is a Cisco Packet Tracer lab demonstrating basic router configuration, incl
 ## 🖥️ Topology
 - **R1** — Cisco 1941 Router
 - **R2** — Cisco 1941 Router
-- Connected via **GigabitEthernet0/0** interfaces using a straight-through cable
+- Connected via **GigabitEthernet0/0** interfaces using a crossover cable
 
 ## 🎯 Lab Objectives
 1. Connect R1 and R2 via their GigabitEthernet0/0 interfaces
